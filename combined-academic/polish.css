@@ -393,3 +393,13 @@
 .learning-list li{margin:0 0 3px}
 .academic-record a{font-weight:600;font-size:13px}
 @media(max-width:600px){.technical-directory{padding:0 15px}.technical-row{grid-template-columns:1fr;gap:5px;padding:14px 0}}
+
+/* Separate, unboxed technical skills in aligned columns. */
+.skills-directory .technical-row{align-items:start;grid-template-columns:minmax(160px,0.8fr) minmax(0,2.8fr);padding:20px 0}
+.individual-skills{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 18px}
+.individual-skills li{position:relative;padding-left:12px;line-height:1.5;font-size:13.5px;overflow-wrap:anywhere}
+.individual-skills li::before{content:"";position:absolute;left:0;top:0.64em;width:4px;height:4px;border-radius:50%;background:var(--accent)}
+@media(max-width:850px){.individual-skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.skills-directory .technical-row{grid-template-columns:1fr;gap:12px}}
+@media(max-width:340px){.individual-skills{grid-template-columns:1fr}}
+.credential-link{font-size:12px;font-weight:500;white-space:nowrap;margin-left:5px}
