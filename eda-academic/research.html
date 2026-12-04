@@ -48,16 +48,18 @@
           <h2>Source-Aware Evaluation of RTL Area and Timing Prediction with Prospective Confirmation</h2>
           <div class="research-question"><strong>Research question:</strong> Can early RTL area and timing predictors be evaluated without source leakage while preserving information chronology and confirming improvements on genuinely fresh physical labels?</div>
         </div>
-        <div class="research-visual eda-flagship-visual"><a href="https://raw.githubusercontent.com/AryanAditta/AryanAditta/main/assets/research/rtl-to-qor-overview.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/AryanAditta/AryanAditta/main/assets/research/rtl-to-qor-overview.png" alt="Overview of source-aware RTL area and timing prediction research" loading="lazy" /></a><span>Open full research overview ↗</span></div>
+        <div class="research-visual eda-flagship-visual"><a href="https://raw.githubusercontent.com/AryanAditta/AryanAditta/main/assets/research/rtl-to-qor-overview.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/AryanAditta/AryanAditta/main/assets/research/rtl-to-qor-overview.png" alt="Historical overview of source-aware RTL area and timing prediction research" loading="lazy" /></a><span>Earlier mapped-area/pre-layout timing study ↗</span></div>
       </div>
       <div class="eda-flagship-detail">
         <ul>
-          <li>The current journal draft evaluates mapped standard-cell area and standardized pre-layout timing under a pinned <strong>Yosys/ABC, OpenSTA and Nangate45</strong> flow.</li>
+          <li>The earlier frozen study evaluates mapped standard-cell area and standardized pre-layout timing under a pinned <strong>Yosys/ABC, OpenSTA and Nangate45</strong> flow.</li>
           <li>Its development corpus contains <strong>681 labelled configurations grouped into 498 source components</strong>, with source-connected grouping and model-specific prediction freezes used to preserve information chronology.</li>
           <li>On fresh prospective cohorts, the Area system reduced MAE from <strong>8,382 to 3,015 µm²</strong> on 39 paired designs, while TimingV2 reduced MAE from <strong>0.167 to 0.136 ns</strong> on a separate 39-design paired timing cohort. The manuscript keeps the stronger Area result and the more metric-sensitive Timing result distinct.</li>
-          <li><strong>Power extension in progress:</strong> a reusable RTL-to-power pilot is being developed around a fixed technology/library and activity contract, separating leakage, internal, switching and total power and optionally validating a smaller subset with simulation-derived activity.</li>
-          <li><strong>Physical-design extension in progress:</strong> a separate OpenROAD pilot carries selected RTL designs from synthesis and pre-layout OpenSTA through floorplanning, placement, CTS and routing while preserving stage-wise timing, area, utilization, wirelength, congestion and physical artifacts.</li>
-          <li>These Power and OpenROAD efforts are currently <strong>feasibility and labeling-pipeline extensions</strong>; they are not yet presented as completed prediction results or as evidence already integrated into the journal manuscript.</li>
+          <li><strong>Current post-route benchmark:</strong> 1,102 RTL designs at 45 nm, with additional characterization of 287 designs at 130 nm (SKY130) and 293 at 7 nm (ASAP7), using Yosys/ABC, OpenSTA and OpenROAD.</li>
+          <li><strong>RTL-only PPA predictor:</strong> development cross-validation yielded median relative errors of 7.9% for area and 10.9% for power; prediction was approximately 30× faster than the full flow, including feature extraction. Used 90% conformal prediction intervals and a separate prospective evaluation on 83 blind external designs, with predictions frozen before labelling.</li>
+          <li>Activity-conditioned power prediction using RTL and a testbench reduced median workload-power error from 29.9% to 19.4%.</li>
+          <li><strong>Verification-gated LLM agent</strong> uses simulation, formal equivalence checks where applicable and physical implementation. It met PPA targets on 4 of 9 public designs, accepting only verification-passing changes. Formal equivalence checking was subject to timeouts on some multiplier-heavy designs.</li>
+          <li>The current post-route work is separate from the earlier mapped-area/pre-layout timing results. <a href="../academic/research.html#rtl-qor">Current research details →</a></li>
         </ul>
         <p class="research-action"><a href="https://github.com/AryanAditta/rtl-qor-source-aware-evaluation" target="_blank" rel="noopener">Public GitHub repository ↗</a></p>
         <ul class="tags"><li>RTL</li><li>Area Prediction</li><li>Timing Prediction</li><li>Yosys/ABC</li><li>OpenSTA</li><li>Source Grouping</li><li>Prospective Evaluation</li><li>Power Pilot</li><li>OpenROAD Extension</li></ul>
@@ -71,8 +73,8 @@
           <div class="status-row"><span class="badge submitted">Manuscript Submitted</span><span class="badge first">First Author</span></div>
           <p class="kicker">Undergraduate Thesis · 2026</p>
           <h3>28 GHz SiGe Power Amplifier Design & Verification</h3>
-          <p>Developed a two-stage Class-A SiGe PA using the <strong>IHP SG13G2 Open PDK</strong> with progressive process-aware and EM-aware realization. Current continuation targets full-custom layout and GDSII-oriented physical realization.</p>
-          <p class="meta"><a href="../rfic-academic/rfic-academicArian_Rahman_Aditta_28GHz_PA_Technical_Summary.pdf" target="_blank" rel="noopener">Technical summary (PDF) ↗</a></p>
+          <p>Developed a two-stage Class-A SiGe PA using the <strong>IHP SG13G2 Open PDK</strong> with progressive process-aware and EM-aware realization. Continuing work includes full-chip GDSII, zero violations across the full 871-rule IHP DRC set, PA-core LVS and post-layout EM-aware simulation. <a href="../academic/research.html#pa28">Current RFIC research →</a></p>
+          <p class="meta"><a href="../rfic-academic/rfic-academicArian_Rahman_Aditta_28GHz_PA_Technical_Summary.pdf" target="_blank" rel="noopener">Historical thesis technical summary (PDF) ↗</a></p><p class="meta">Historical thesis material: the originally reported 17.40 dB gain was superseded by 15.94 dB at 28 GHz upon re-verification of the saved process-aware schematic. The 17.67 dB post-layout EM-aware result is a separate continuing-research checkpoint.</p>
           <ul class="tags"><li>RFIC</li><li>IHP SG13G2</li><li>SiGe BiCMOS</li><li>Open-Source EDA</li></ul>
         </article>
         <article class="card support-card complementary-card">

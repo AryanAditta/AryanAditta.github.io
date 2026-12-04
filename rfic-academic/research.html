@@ -35,7 +35,7 @@
     <article class="research-card research-card-stacked" id="pa">
       <div class="research-visual research-visual-wide">
         <a href="https://raw.githubusercontent.com/AryanAditta/AryanAditta/main/assets/research/pa-research-overview.png" target="_blank" rel="noopener" aria-label="Open 28 GHz SiGe PA research overview image"><img src="https://raw.githubusercontent.com/AryanAditta/AryanAditta/main/assets/research/pa-research-overview.png" alt="Overview of the 28 GHz SiGe power amplifier research workflow" loading="lazy" /></a>
-        <span>Open full research overview ↗</span>
+        <span>Historical thesis overview · corrected gain 15.94 dB ↗</span>
       </div>
       <div class="research-copy research-copy-wide">
         <div class="status-row"><span class="badge submitted">Manuscript Submitted</span><span class="badge first">First Author</span></div>
@@ -45,12 +45,15 @@
         <ul>
           <li>Designed and simulated a two-stage 28-GHz Class-A SiGe power amplifier using the <strong>IHP SG13G2 130-nm SiGe BiCMOS Open PDK</strong> with Qucs-S, ngspice/Xyce, KLayout and EM-aware modeling.</li>
           <li>Developed a progressive <strong>ideal-passive → PDK-aware → EM-aware</strong> workflow to study how increasingly realistic passive implementation changes RF performance.</li>
-          <li>The final process-aware configuration achieved approximately <strong>17.4 dB gain at 28 GHz</strong>, with S11/S22 near −13 dB and K ≈ 12.</li>
+          <li>Earlier process-aware schematic checkpoint: <strong>15.94 dB gain at 28 GHz</strong>, following re-verification of the saved thesis schematic.</li>
           <li>Used machine learning as a supporting design-exploration layer while retaining circuit simulation as the primary verification authority.</li>
           <li>A first-author thesis-derived manuscript has been submitted to ICCIT 2026.</li>
-          <li>The work is continuing toward <strong>full-custom layout and GDSII-level realization</strong>, including DRC/LVS-oriented physical verification and parasitic-aware verification of the 28-GHz PA.</li>
+          <li>Full-chip GDSII layout with <strong>zero violations across the full IHP DRC set (871 rules)</strong>, including density and antenna checks, and successful PA-core LVS. Post-layout EM-aware simulation after retuning achieved <strong>17.67 dB S21</strong>, S11/S22 of −16.4 dB and 23.4–31.0 GHz 3-dB bandwidth.</li>
+          <li>Evaluated 36 PVT corners (stable at all evaluated corners) and 1,000 small-signal Monte Carlo samples, all of which met specifications (reported S21: 17.63 ± 0.29 dB, mean ± SD). HBT stress analysis and Palace FEM cross-check were also performed. Stability at the PVT corners does not establish that all performance specifications passed at every corner.</li>
+          <li>Uncertainty-aware GP surrogates, conformal prediction and Bayesian optimization on approximately 2,500 simulations cross-checked in ngspice and Xyce. Best schematic-level simulated result: 19.8 dB gain, 11.7 dBm Psat and 15.7% PAE. <strong>6/6 corner-robust conformal-search designs</strong> met all design rules across three process corners, compared with 0/4 mean-only search designs.</li>
+          <li>All RF results are simulation-based; no fabricated or measured silicon is claimed. <a href="../academic/research.html#pa28">Current research details →</a></li>
         </ul>
-        <p class="research-action"><a href="rfic-academicArian_Rahman_Aditta_28GHz_PA_Technical_Summary.pdf" target="_blank" rel="noopener">Technical Summary (PDF) ↗</a></p>
+        <p class="research-action"><a href="rfic-academicArian_Rahman_Aditta_28GHz_PA_Technical_Summary.pdf" target="_blank" rel="noopener">Historical thesis technical summary (PDF) ↗</a></p><p class="meta">Historical thesis material: the originally reported 17.40 dB gain was superseded by 15.94 dB at 28 GHz upon re-verification of the saved process-aware schematic. The 17.67 dB post-layout EM-aware result is a separate continuing-research checkpoint.</p>
         <ul class="tags"><li>IHP SG13G2</li><li>SiGe BiCMOS</li><li>28 GHz PA</li><li>Qucs-S</li><li>ngspice/Xyce</li><li>KLayout</li><li>EM-Aware Design</li><li>Full-Custom Layout</li><li>GDSII</li></ul>
       </div>
     </article>
@@ -66,7 +69,7 @@
           <li>Studies four circuit families in one consistent framework: <strong>common-emitter and cascode PA/LNA topologies</strong>.</li>
           <li>Varies physically meaningful parameters including <strong>bias, device sizing, RF chokes and matching networks</strong>.</li>
           <li>Characterizes candidate configurations through DC verification, S-parameter and stability analysis, <strong>noise-figure and harmonic-balance analysis</strong>, impedance matching and Python post-processing.</li>
-          <li>Builds a structured <strong>design-response dataset</strong> for comparative topology analysis and later surrogate/ML-assisted RF design-space exploration.</li>
+          <li>Built approximately <strong>2,200 simulation-verified design records</strong> across ideal and PDK-based passives, seeded by 57 hand-designed reference circuits; 500+ designs were re-simulated in Qucs-S.</li><li>Simulation-in-the-loop AI design assistant uses GP/ensemble surrogates with cross-validated R² up to 0.999 and active learning, searching up to 400,000 candidates per specification. All 24 evaluated proposals met their specifications in full circuit simulation. <a href="../academic/research.html#rf27">Current research details →</a></li>
           <li>The numerical dataset remains private research data; the public repository exposes selected schematics, methodology and reproducible documentation.</li>
           <li>All results are simulation-based and are not presented as fabricated or measured-silicon performance.</li>
         </ul>
@@ -113,7 +116,7 @@
         <article class="card support-card complementary-card">
           <div class="status-row"><span class="badge">Manuscript in Preparation</span></div>
           <h3>Source-Aware RTL Area & Timing Prediction</h3>
-          <p>The current journal draft evaluates mapped-area and standardized pre-layout timing prediction from RTL using <strong>source-aware grouping, frozen-model confirmation and a pinned Yosys/ABC/OpenSTA Nangate45 flow</strong>. Separate RTL-to-power and OpenROAD physical-design pilots are now being developed as possible later extensions toward broader cross-stage QoR analysis; they are not yet claimed as integrated manuscript results.</p>
+          <p>The earlier frozen study evaluates mapped-area and pre-layout timing prediction using source-aware grouping and prospective confirmation. The current extension covers post-route PPA prediction, activity-conditioned power and verification-gated RTL optimization. <a href="../academic/research.html#rtl-qor">Current RTL-to-PPA research →</a></p>
           <p class="meta"><a href="https://github.com/AryanAditta/rtl-qor-source-aware-evaluation" target="_blank" rel="noopener">Reproducibility repository ↗</a></p>
           <ul class="tags"><li>RTL</li><li>QoR Prediction</li><li>Yosys</li><li>OpenSTA</li><li>Prospective Evaluation</li><li>Power Extension</li><li>OpenROAD</li></ul>
         </article>
