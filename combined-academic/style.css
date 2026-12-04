@@ -9,8 +9,8 @@
   --accent-soft: #e7f0f4;
   --border: #d8ddda;
   --border-strong: #c8d0cc;
-  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
-  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --serif: "Times New Roman", Times, serif;
+  --sans: "Times New Roman", Times, serif;
   --shadow: 0 10px 28px rgba(28, 47, 58, 0.055);
   --shadow-hover: 0 14px 34px rgba(28, 47, 58, 0.085);
 }
@@ -21,7 +21,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: var(--sans);
+  font-family: "Times New Roman", Times, serif;
   font-size: 16.25px;
   line-height: 1.68;
   -webkit-font-smoothing: antialiased;
@@ -60,7 +60,7 @@ body {
 .brand {
   color: var(--accent);
   text-decoration: none;
-  font-family: var(--serif);
+  font-family: "Times New Roman", Times, serif;
   font-weight: 600;
   font-size: 18px;
   letter-spacing: 0.04em;
@@ -93,7 +93,7 @@ section { margin-top: 56px; }
 section:first-child { margin-top: 0; }
 
 h1, h2, h3, h4 {
-  font-family: var(--serif);
+  font-family: "Times New Roman", Times, serif;
   color: var(--text);
   line-height: 1.2;
 }
@@ -293,7 +293,7 @@ a:hover { color: var(--accent); }
 .highlight-item:nth-last-child(-n+3) { border-bottom: 0; }
 .highlight-item strong {
   color: var(--accent);
-  font-family: var(--serif);
+  font-family: "Times New Roman", Times, serif;
   font-size: 1.25rem;
   line-height: 1.18;
   margin-bottom: 7px;
@@ -535,7 +535,7 @@ a:hover { color: var(--accent); }
   top: 18px;
   right: 19px;
   color: #b4bec3;
-  font-family: var(--serif);
+  font-family: "Times New Roman", Times, serif;
   font-size: 1.05rem;
   font-weight: 600;
 }
@@ -565,7 +565,7 @@ a:hover { color: var(--accent); }
   top: 17px;
   right: 18px;
   color: #b4bec3;
-  font-family: var(--serif);
+  font-family: "Times New Roman", Times, serif;
   font-size: .95rem;
 }
 
