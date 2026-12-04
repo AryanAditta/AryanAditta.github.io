@@ -380,3 +380,16 @@
 .pub-disclosure pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;background:#f4f6f5;border:1px solid var(--border);border-radius:5px;padding:12px;margin:8px 0 4px}
 .publication-card[id],.complementary-card[id]{scroll-margin-top:28px}
 .news-box .timeline-item a{font-size:12.5px;font-weight:600;white-space:nowrap}
+
+/* Academic technical directory: no individual skill badges or card grids. */
+.technical-directory{margin:0;background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:0 22px}
+.technical-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.15fr);gap:14px 28px;align-items:baseline;padding:17px 0;border-bottom:1px solid var(--border)}
+.technical-row:last-child{border-bottom:0}
+.technical-row dt{font-weight:600;color:var(--accent);font-size:14px;line-height:1.5}
+.technical-row dd{margin:0;color:var(--text);font-size:14px;line-height:1.75;overflow-wrap:anywhere}
+.technical-row dd p{margin:0 0 5px}
+.learning-provider{font-weight:400;font-size:12px;color:var(--muted)}
+.learning-list{margin:0;padding-left:18px}
+.learning-list li{margin:0 0 3px}
+.academic-record a{font-weight:600;font-size:13px}
+@media(max-width:600px){.technical-directory{padding:0 15px}.technical-row{grid-template-columns:1fr;gap:5px;padding:14px 0}}
