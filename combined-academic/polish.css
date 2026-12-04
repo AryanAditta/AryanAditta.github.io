@@ -369,3 +369,14 @@
 .header-row.centered-nav{justify-content:center}
 .centered-nav nav{justify-content:center;gap:10px 26px}
 @media(max-width:600px){.centered-nav nav{gap:5px 14px}}
+
+/* Academic publication resources and native expandable records. */
+.pub-actions{display:flex;flex-wrap:wrap;gap:6px 10px;margin:12px 0 6px}
+.pub-actions a{display:inline-block;border:1px solid var(--border);border-radius:5px;background:var(--surface);padding:4px 9px;font-size:12.5px;font-weight:600;text-decoration:none}
+.pub-actions a:hover{border-color:var(--accent);color:var(--accent)}
+.pub-disclosure{margin:8px 0 0;border-top:1px solid var(--border);padding:8px 0 2px}
+.pub-disclosure summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:13px;width:fit-content}
+.pub-disclosure p{margin:8px 0 5px;font-size:14px;line-height:1.65}
+.pub-disclosure pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;background:#f4f6f5;border:1px solid var(--border);border-radius:5px;padding:12px;margin:8px 0 4px}
+.publication-card[id],.complementary-card[id]{scroll-margin-top:28px}
+.news-box .timeline-item a{font-size:12.5px;font-weight:600;white-space:nowrap}
