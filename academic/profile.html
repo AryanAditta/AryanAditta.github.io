@@ -24,15 +24,14 @@
 .academic-metric dd{margin:0;color:var(--text);font-size:23px;font-weight:600;line-height:1.35;letter-spacing:0;font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
 .metric-secondary{font-size:18px;font-weight:500;color:var(--muted)}
 .rank-percentile{font-size:13px;font-weight:500;color:var(--muted);margin-left:3px}
-.academic-metric .term-values{display:flex;justify-content:center;align-items:baseline;gap:10px;font-size:22px}
-.term-values span+span::before{content:"·";display:inline-block;margin-right:10px;font-weight:400;color:var(--muted)}
-@media(max-width:800px){.academic-metric{padding-inline:12px}.academic-metric dd{font-size:21px}.academic-metric .term-values{font-size:19px;gap:6px}.term-values span+span::before{margin-right:6px}.rank-percentile{font-size:12px}.metric-secondary{font-size:16px}}
+.academic-metric .term-values{font-size:21px;word-spacing:.06em;white-space:normal}
+@media(max-width:800px){.academic-metric{padding-inline:12px}.academic-metric dd{font-size:21px}.academic-metric .term-values{font-size:19px}.rank-percentile{font-size:12px}.metric-secondary{font-size:16px}}
 @media(max-width:650px){.academic-metrics{grid-template-columns:1fr;padding:0}.academic-metric,.academic-metric:first-child,.academic-metric:last-child{align-items:flex-start;text-align:left;padding:12px 0}.academic-metric+.academic-metric{border-left:0;border-top:1px solid var(--border)}.academic-metric dd{white-space:normal}}
 </style>
 </head>
 <body>
   <div class="focus-bar">Prospective Graduate Researcher · Fall 2027</div>
-  <header class="site-header"><div class="wrap header-row centered-nav"><nav aria-label="Primary navigation"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="projects.html">Projects</a><a href="profile.html" class="active" aria-current="page">Education</a><a href="about.html">About Me</a></nav></div></header>
+  <header class="site-header"><div class="wrap header-row centered-nav"><nav aria-label="Primary navigation"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="projects.html">Projects</a><a href="profile.html" class="active" aria-current="page">Profile</a><a href="about.html">About Me</a></nav></div></header>
 
   <main class="wrap">
     <div class="page-intro">
@@ -48,7 +47,7 @@
         <dl class="academic-metrics" aria-label="Academic results">
           <div class="academic-metric"><dt>CGPA</dt><dd>3.71<span class="metric-secondary"> / 4.00</span></dd></div>
           <div class="academic-metric"><dt>Class Rank</dt><dd>5<span class="metric-secondary"> / 60</span> <span class="rank-percentile">(Top 8.3%)</span></dd></div>
-          <div class="academic-metric"><dt>Final Four Term GPAs</dt><dd class="term-values"><span>3.89</span><span>4.00</span><span>4.00</span><span>3.88</span></dd></div>
+          <div class="academic-metric"><dt>Final Four Term GPAs</dt><dd class="term-values">3.89 · 4.00 · 4.00 · 3.88</dd></div>
         </dl>
         <p><strong>Undergraduate thesis:</strong> Open-Source RFIC Design and Verification of a 28 GHz Two-Stage Class-A SiGe Power Amplifier with Machine-Learning-Assisted Optimization.</p>
         <p><strong>Selected coursework:</strong> <strong>VLSI Design & Nanotechnology · Analog Electronics · Microwave Engineering · Antenna Engineering</strong> · Digital Communications · Signals & Systems · Digital Signal Processing · Microprocessors & Microcomputers · Digital Electronics & Logic Circuits · Machine Learning</p>
