@@ -2,9 +2,17 @@
 
 Source repository for the academic and research websites of **Arian Rahman Aditta**, B.Sc. ECE, Khulna University of Engineering & Technology (KUET).
 
-The portfolio is intentionally split into two research-facing tracks so that each site can remain focused while both reflect the same underlying academic record.
+The central academic portfolio presents my integrated-circuit design and electronic design automation research together. The two specialized sites remain available as focused research profiles.
 
 ## Research Websites
+
+### Central Academic Portfolio
+
+**Live site:** https://aryanaditta.github.io/academic/
+
+**Current CV:** https://aryanaditta.github.io/academic/Arian_Rahman_Aditta_CV.pdf
+
+The central site is the primary reference for current research descriptions, publications, selected projects, education and academic background. The former `/combined-academic/` addresses redirect to the corresponding `/academic/` pages.
 
 ### RF/mmWave IC Research
 
@@ -18,7 +26,7 @@ Primary themes:
 - 27 GHz PA/LNA design-space generation
 - RFIC design automation and ML-assisted hardware exploration
 
-**Permanent RFIC CV:** https://aryanaditta.github.io/rfic-academic/Arian_Rahman_Aditta_RFIC_CV.pdf
+**CV:** https://aryanaditta.github.io/academic/Arian_Rahman_Aditta_CV.pdf
 
 ### VLSI / EDA Research
 
@@ -29,10 +37,10 @@ Primary themes:
 - Physical-design automation
 - GRACE relational floorplanning
 - ML/GNN methods for EDA
-- Source-aware RTL-to-QoR prediction
-- Ongoing RTL-to-power and OpenROAD physical-design characterization pilots
+- Source-aware RTL-to-PPA prediction, including activity-conditioned power estimation
+- Verification-gated LLM-based RTL optimization
 
-**Permanent EDA CV:** https://aryanaditta.github.io/eda-academic/Arian_Rahman_Aditta_EDA_CV.pdf
+**CV:** https://aryanaditta.github.io/academic/Arian_Rahman_Aditta_CV.pdf
 
 ## Current Research Identity
 
@@ -46,14 +54,14 @@ The broader research goal is to combine hardware understanding with computationa
 ## Repository Contents
 
 This repository contains:
-- RFIC and EDA website pages
-- permanent CV files used by the public website buttons
+- Central academic site and specialized RFIC and EDA website pages
+- Current central CV used by all three website buttons
 - research overview figures and visual assets
 - publication and project summaries
 - academic profile pages
 - GitHub Pages deployment configuration
 
-The permanent CV filenames are retained so previously shared website URLs continue to point to the latest versions.
+The central CV URL is the maintained current version. Earlier specialized CV files and historical research materials are retained for compatibility; use the central CV for current applications. The historical 28 GHz thesis-stage gain was corrected to 15.94 dB in the current research descriptions.
 
 ## Research Links
 
