@@ -14,12 +14,20 @@
   <link rel="canonical" href="https://aryanaditta.github.io/combined-academic/profile.html" />
   
 <style>
-/* Academic metric typography: override the inherited generic span size. */
-.edu-stats > span > strong{font-size:13px;letter-spacing:.045em;margin-bottom:8px}
-.edu-stats .edu-value{font-size:clamp(1.45rem,2.25vw,1.75rem);font-weight:700;line-height:1.25;font-variant-numeric:tabular-nums}
-.edu-stats .edu-value .percentile{display:block;font-family:var(--sans);font-size:.9rem;font-weight:600;margin-top:4px;line-height:1.4}
-.edu-stats > span{min-height:88px}
-@media(max-width:600px){.edu-stats .edu-value{font-size:1.55rem}.edu-stats > span{min-height:auto}}
+/* Compact academic summary, with shared label and value baselines. */
+.academic-metrics{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1.7fr);margin:22px 0;padding:15px 0;border-block:1px solid var(--border);font-family:var(--sans)}
+.academic-metric{min-width:0;padding:0 20px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center}
+.academic-metric:first-child{padding-left:0}
+.academic-metric:last-child{padding-right:0}
+.academic-metric+.academic-metric{border-left:1px solid var(--border)}
+.academic-metric dt{font-size:13px;font-weight:600;color:var(--muted);letter-spacing:0;line-height:1.4;margin:0 0 6px}
+.academic-metric dd{margin:0;color:var(--text);font-size:23px;font-weight:600;line-height:1.35;letter-spacing:0;font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.metric-secondary{font-size:18px;font-weight:500;color:var(--muted)}
+.rank-percentile{font-size:13px;font-weight:500;color:var(--muted);margin-left:3px}
+.academic-metric .term-values{display:flex;justify-content:center;align-items:baseline;gap:10px;font-size:22px}
+.term-values span+span::before{content:"·";display:inline-block;margin-right:10px;font-weight:400;color:var(--muted)}
+@media(max-width:800px){.academic-metric{padding-inline:12px}.academic-metric dd{font-size:21px}.academic-metric .term-values{font-size:19px;gap:6px}.term-values span+span::before{margin-right:6px}.rank-percentile{font-size:12px}.metric-secondary{font-size:16px}}
+@media(max-width:650px){.academic-metrics{grid-template-columns:1fr;padding:0}.academic-metric,.academic-metric:first-child,.academic-metric:last-child{align-items:flex-start;text-align:left;padding:12px 0}.academic-metric+.academic-metric{border-left:0;border-top:1px solid var(--border)}.academic-metric dd{white-space:normal}}
 </style>
 </head>
 <body>
@@ -37,11 +45,11 @@
       <div class="section-head"><p class="kicker">Education</p><h2>Khulna University of Engineering & Technology</h2></div>
       <div class="edu-box">
         <p class="degree">B.Sc. Engineering in Electronics and Communication Engineering · 2022–2026</p>
-        <div class="edu-stats">
-          <span><strong>CGPA</strong><span class="edu-value">3.71 / 4.00</span></span>
-          <span><strong>Class Rank</strong><span class="edu-value">5 / 60 <span class="percentile">(Top 8.3%)</span></span></span>
-          <span><strong>Final Four Term GPAs</strong><span class="edu-value">3.89 · 4.00 · 4.00 · 3.88</span></span>
-        </div>
+        <dl class="academic-metrics" aria-label="Academic results">
+          <div class="academic-metric"><dt>CGPA</dt><dd>3.71<span class="metric-secondary"> / 4.00</span></dd></div>
+          <div class="academic-metric"><dt>Class Rank</dt><dd>5<span class="metric-secondary"> / 60</span> <span class="rank-percentile">(Top 8.3%)</span></dd></div>
+          <div class="academic-metric"><dt>Final Four Term GPAs</dt><dd class="term-values"><span>3.89</span><span>4.00</span><span>4.00</span><span>3.88</span></dd></div>
+        </dl>
         <p><strong>Undergraduate thesis:</strong> Open-Source RFIC Design and Verification of a 28 GHz Two-Stage Class-A SiGe Power Amplifier with Machine-Learning-Assisted Optimization.</p>
         <p><strong>Selected coursework:</strong> <strong>VLSI Design & Nanotechnology · Analog Electronics · Microwave Engineering · Antenna Engineering</strong> · Digital Communications · Signals & Systems · Digital Signal Processing · Microprocessors & Microcomputers · Digital Electronics & Logic Circuits · Machine Learning</p>
       <p class="academic-record"><strong>Academic record:</strong> 163 earned credits · 8 terms · KUET provisional grade sheets, verified 17 September 2026.<br><a href="https://drive.google.com/file/d/1tt1LZqzSm08oorQs-M7-ehNN9keAPe2v/view?usp=drivesdk" target="_blank" rel="noopener">View provisional grade sheets (PDF) ↗</a></p></div>
