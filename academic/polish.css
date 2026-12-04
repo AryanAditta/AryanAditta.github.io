@@ -1,0 +1,410 @@
+/* Professor-facing refinements for the EDA academic site. */
+
+/* Education: one outer education box with a clean metrics row. */
+.edu-stats {
+  display: grid;
+  grid-template-columns: .8fr 1fr 1.7fr;
+  gap: 0;
+  margin: 20px 0 24px;
+  padding: 17px 0 16px;
+  border-top: 1px solid #dce4e1;
+  border-bottom: 1px solid #dce4e1;
+}
+.edu-stats > span {
+  min-height: 76px;
+  padding: 4px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.edu-stats > span:first-child { padding-left: 0; }
+.edu-stats > span:last-child { padding-right: 0; }
+.edu-stats > span + span { border-left: 1px solid #dce4e1; }
+.edu-stats > span > strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #2f6a86;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .065em;
+  text-transform: uppercase;
+  text-align: center;
+}
+.edu-stats .edu-value,
+.edu-stats .percentile {
+  min-height: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.edu-value {
+  display: block;
+  width: 100%;
+  color: #1f2428;
+  font-family: var(--serif);
+  font-size: 1.62rem;
+  font-weight: 700;
+  line-height: 1.22;
+  text-align: center;
+}
+.edu-value .percentile { display: inline; color: #173b52; font-weight: 800; }
+
+/* Supporting copy stays one visual level below titles. */
+.experience-row p,
+.experience-row .profile-list,
+.experience-row .profile-list li { font-size: 14.15px; line-height: 1.58; }
+.support-card > p:not(.kicker) { color: #4a5358; font-size: 14px; line-height: 1.58; }
+.support-card .support-points {
+  margin-top: 10px;
+  color: #4a5358;
+  font-size: 14px;
+  line-height: 1.58;
+}
+.support-card .support-points li { margin-bottom: 8px; }
+.project-card > p:not(.kicker) { font-size: 14px; line-height: 1.56; color: #4a5358; }
+.manuscript-card > p {
+  margin-bottom: 0;
+  color: #626a70 !important;
+  font-size: 13px !important;
+  font-style: italic;
+  line-height: 1.5;
+}
+.rfic-priority { border-left-color: #2f6a86; }
+
+/* Capability-first technical signal; deliberately not KPI-like. */
+.technical-signal {
+  margin-top: 34px;
+  padding: 20px 22px 16px;
+  background: #f8faf9;
+  border: 1px solid #cfd8d4;
+  border-left: 4px solid #6f8996;
+  border-radius: 8px;
+  box-shadow: 0 7px 20px rgba(28,47,58,.035);
+}
+.signal-heading {
+  display: block;
+  margin-bottom: 13px;
+  text-align: left;
+}
+.signal-heading .kicker { margin: 0 0 5px; }
+.signal-heading h2 { margin: 0; font-size: 1.28rem; }
+.signal-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid #d7dfdb;
+  border-bottom: 1px solid #d7dfdb;
+}
+.signal-grid-skills { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.signal-item {
+  min-height: 86px;
+  padding: 15px 16px 13px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-right: 1px solid #d7dfdb;
+}
+.signal-item:first-child { padding-left: 0; }
+.signal-item:last-child { border-right: 0; padding-right: 0; }
+.signal-grid-skills .signal-item:nth-child(3n) { border-right: 0; padding-right: 0; }
+.signal-grid-skills .signal-item:nth-child(3n+1) { padding-left: 0; }
+.signal-grid-skills .signal-item:nth-child(-n+3) { border-bottom: 1px solid #d7dfdb; }
+.signal-value {
+  color: #173b52;
+  font-family: var(--serif);
+  font-size: .91rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -.015em;
+}
+.signal-label {
+  margin-top: 6px;
+  color: #646d72;
+  font-size: 11.9px;
+  line-height: 1.42;
+}
+
+/* Homepage research figures match the RFIC treatment. */
+.feature-visual-captioned {
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 16px 12px;
+}
+.feature-visual-captioned .feature-image-link {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+.feature-visual-captioned .feature-image-link img {
+  width: 100%;
+  max-height: 220px;
+  object-fit: contain;
+}
+.feature-overview-link {
+  display: block;
+  width: 100%;
+  margin: 3px 0 0;
+  padding: 3px 0 1px;
+  color: #526168;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.35;
+  text-decoration: none;
+  text-align: center;
+}
+.feature-overview-link:hover { color: #173b52; text-decoration: none; }
+
+/* Flagship EDA research: question/identity left, overview right, evidence below. */
+.eda-flagship {
+  margin: 0 0 30px;
+  padding: 24px 26px 22px;
+  background: #fff;
+  border: 1px solid #d6ddda;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(28,47,58,.045);
+}
+.eda-flagship-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.03fr) minmax(360px, .97fr);
+  gap: 28px;
+  align-items: start;
+}
+.eda-flagship-summary {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.eda-flagship-summary .status-row { margin-bottom: 10px; }
+.eda-flagship-summary .meta { margin: 0 0 7px; }
+.eda-flagship-summary h2 {
+  margin: 0 0 13px;
+  font-size: 1.5rem;
+  line-height: 1.28;
+}
+.eda-flagship-summary .research-question { margin: 0; }
+.eda-flagship-visual {
+  min-height: 0;
+  height: auto;
+  align-self: start;
+  padding: 10px 12px 9px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.eda-flagship-visual a {
+  display: flex;
+  width: 100%;
+  flex: 0 0 auto;
+  align-items: flex-start;
+  justify-content: center;
+}
+.eda-flagship-visual img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+}
+.eda-flagship-visual span {
+  margin-top: 7px;
+  text-align: center;
+}
+.eda-flagship-detail {
+  margin-top: 17px;
+  padding-top: 15px;
+  border-top: 1px solid #e1e6e3;
+  color: #4a5358;
+  font-size: 14px;
+  line-height: 1.58;
+}
+.eda-flagship-detail > ul:not(.tags) {
+  margin: 0 0 11px 20px;
+  padding: 0;
+}
+.eda-flagship-detail > ul:not(.tags) li { margin-bottom: 8px; }
+.research-action {
+  margin: 4px 0 9px;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+.research-action a {
+  text-decoration: none;
+  border-bottom: 1px solid #bed0d9;
+  padding-bottom: 2px;
+}
+
+/* Supporting hardware/design-automation work is substantial but secondary. */
+.complementary-grid { align-items: stretch; }
+.complementary-card {
+  height: 100%;
+  border-top: 3px solid #d5e2e7;
+  padding: 24px 24px 23px;
+}
+.complementary-card h3 { font-size: 1.24rem; margin-bottom: 10px; }
+.complementary-card > p:not(.kicker) {
+  color: #414b50;
+  font-size: 14.25px;
+  line-height: 1.62;
+}
+.complementary-card .status-row { margin-bottom: 12px; }
+
+/* Broader non-EDA work appears last and deliberately uses less space. */
+.secondary-research-section { margin-top: 42px; }
+.compact-secondary-research {
+  padding: 19px 22px 18px;
+  border-top: 2px solid #e2e7e4;
+}
+.compact-secondary-research .status-row { margin-bottom: 10px; }
+.compact-secondary-research h3 {
+  margin: 0 0 8px;
+  font-size: 1.12rem;
+  line-height: 1.36;
+}
+.compact-secondary-research > p:not(.kicker) {
+  margin-bottom: 10px;
+  color: #5b6266;
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+.compact-secondary-research .tags { margin-top: 8px; }
+
+/* Debate distinctions. */
+.debate-box { padding: 20px 24px; }
+.debate-list {
+  margin: 0;
+  padding-left: 24px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px 34px;
+  color: #3b454a;
+  font-size: 13.5px;
+}
+.debate-list li { padding-left: 5px; line-height: 1.48; }
+.debate-list li::marker { color: #2f6a86; font-weight: 800; }
+.debate-list strong { color: #173b52; font-weight: 800; }
+
+/* Technical stack. */
+.tool-grid { gap: 18px; align-items: stretch; grid-auto-rows: 1fr; }
+.tool-grid > .panel {
+  min-height: 0;
+  height: 100%;
+  margin-top: 0 !important;
+  padding: 23px 24px 22px;
+  display: flex;
+  flex-direction: column;
+  border-color: #ccd7d2;
+  box-shadow: 0 7px 20px rgba(28,47,58,.045);
+}
+.tool-grid .panel h3 { margin: 3px 0 15px; color: #173b52; font-size: 1.24rem; }
+.tool-grid .tool-index { color: #7d929d; font-size: 11px; font-weight: 800; letter-spacing: .08em; }
+.skill-list { display: flex; flex-wrap: wrap; gap: 7px; align-content: flex-start; }
+.skill-list span {
+  display: inline-block;
+  padding: 5px 8px;
+  background: #edf4f6;
+  border: 1px solid #cfdee4;
+  border-radius: 6px;
+  color: #26343c;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.32;
+}
+
+@media (max-width: 900px) {
+  .eda-flagship-top { grid-template-columns: 1fr; gap: 16px; }
+  .eda-flagship-summary { justify-content: flex-start; }
+  .eda-flagship-visual { height: auto; }
+  .eda-flagship-visual img { max-height: 320px; }
+}
+
+@media (max-width: 820px) {
+  .signal-grid,
+  .signal-grid-skills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .signal-grid-skills .signal-item {
+    padding: 15px 16px 13px;
+    border-right: 1px solid #d7dfdb;
+    border-bottom: 1px solid #d7dfdb;
+  }
+  .signal-grid-skills .signal-item:nth-child(odd) { padding-left: 0; }
+  .signal-grid-skills .signal-item:nth-child(even) { border-right: 0; padding-right: 0; }
+  .signal-grid-skills .signal-item:nth-last-child(-n+2) { border-bottom: 0; }
+}
+
+@media (max-width: 720px) {
+  .edu-stats { grid-template-columns: 1fr; padding: 8px 0; }
+  .edu-stats > span { min-height: auto; padding: 13px 0; }
+  .edu-stats > span + span { border-left: 0; border-top: 1px solid #e1e7e4; }
+  .edu-value { font-size: 1.48rem; }
+  .tool-grid > .panel { min-height: auto; }
+  .debate-list { grid-template-columns: 1fr; gap: 8px; }
+  .technical-signal { padding: 18px 18px 14px; }
+  .eda-flagship { padding: 20px 19px 19px; }
+}
+
+@media (max-width: 520px) {
+  .signal-grid,
+  .signal-grid-skills { grid-template-columns: 1fr; }
+  .signal-grid-skills .signal-item,
+  .signal-grid-skills .signal-item:nth-child(odd),
+  .signal-grid-skills .signal-item:nth-child(even) {
+    padding: 13px 0;
+    border-right: 0;
+    border-bottom: 1px solid #d7dfdb;
+  }
+  .signal-grid-skills .signal-item:last-child { border-bottom: 0; }
+  .eda-flagship-summary h2 { font-size: 1.34rem; }
+}
+/* Combined profile: preserve the specialist academic layout. */
+.featured-grid{align-items:stretch}.feature-card{min-width:0}.eda-flagship{scroll-margin-top:100px}.feature-visual img{object-fit:contain}.research-visual img{max-width:100%}
+
+/* Shared navigation for the combined academic portfolio. */
+.header-row.centered-nav{justify-content:center}
+.centered-nav nav{justify-content:center;gap:10px 26px}
+@media(max-width:600px){.centered-nav nav{gap:5px 14px}}
+
+/* Academic publication resources and native expandable records. */
+.pub-actions{display:flex;flex-wrap:wrap;gap:6px 10px;margin:12px 0 6px}
+.pub-actions a{display:inline-block;border:1px solid var(--border);border-radius:5px;background:var(--surface);padding:4px 9px;font-size:12.5px;font-weight:600;text-decoration:none}
+.pub-actions a:hover{border-color:var(--accent);color:var(--accent)}
+.pub-disclosure{margin:8px 0 0;border-top:1px solid var(--border);padding:8px 0 2px}
+.pub-disclosure summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:13px;width:fit-content}
+.pub-disclosure p{margin:8px 0 5px;font-size:14px;line-height:1.65}
+.pub-disclosure pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;background:#f4f6f5;border:1px solid var(--border);border-radius:5px;padding:12px;margin:8px 0 4px}
+.publication-card[id],.complementary-card[id]{scroll-margin-top:28px}
+.news-box .timeline-item a{font-size:12.5px;font-weight:600;white-space:nowrap}
+
+/* Academic technical directory: no individual skill badges or card grids. */
+.technical-directory{margin:0;background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:0 22px}
+.technical-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.15fr);gap:14px 28px;align-items:baseline;padding:17px 0;border-bottom:1px solid var(--border)}
+.technical-row:last-child{border-bottom:0}
+.technical-row dt{font-weight:600;color:var(--accent);font-size:14px;line-height:1.5}
+.technical-row dd{margin:0;color:var(--text);font-size:14px;line-height:1.75;overflow-wrap:anywhere}
+.technical-row dd p{margin:0 0 5px}
+.learning-provider{font-weight:400;font-size:12px;color:var(--muted)}
+.learning-list{margin:0;padding-left:18px}
+.learning-list li{margin:0 0 3px}
+.academic-record a{font-weight:600;font-size:13px}
+@media(max-width:600px){.technical-directory{padding:0 15px}.technical-row{grid-template-columns:1fr;gap:5px;padding:14px 0}}
+
+/* Separate, unboxed technical skills in aligned columns. */
+.skills-directory .technical-row{align-items:start;grid-template-columns:minmax(160px,0.8fr) minmax(0,2.8fr);padding:20px 0}
+.individual-skills{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 18px}
+.individual-skills li{position:relative;padding-left:12px;line-height:1.5;font-size:13.5px;overflow-wrap:anywhere}
+.individual-skills li::before{content:"";position:absolute;left:0;top:0.64em;width:4px;height:4px;border-radius:50%;background:var(--accent)}
+@media(max-width:850px){.individual-skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.skills-directory .technical-row{grid-template-columns:1fr;gap:12px}}
+@media(max-width:340px){.individual-skills{grid-template-columns:1fr}}
+.credential-link{font-size:12px;font-weight:500;white-space:nowrap;margin-left:5px}
+
+/* Warm academic typography with readable humanist body text. */
+html,body,button,input,select,textarea,summary{font-family:var(--sans)}
+h1,h2,h3,h4,.edu-value{font-family:var(--serif)}
+pre,code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
