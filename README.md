@@ -56,12 +56,24 @@ The broader research goal is to combine hardware understanding with computationa
 This repository contains:
 - Central academic site and specialized RFIC and EDA website pages
 - Current central CV used by all three website buttons
-- research overview figures and visual assets
+- Four current research workflow figures in `assets/research/`, shared by the academic websites and [GitHub profile](https://github.com/AryanAditta)
+- Research-page-specific responsive styling in `assets/css/research-workflows.css`; historical figures remain preserved
 - publication and project summaries
 - academic profile pages
 - GitHub Pages deployment configuration
 
 The central CV URL is the maintained current version. Earlier specialized CV files and historical research materials are retained for compatibility; use the central CV for current applications. The historical 28 GHz thesis-stage gain was corrected to 15.94 dB in the current research descriptions.
+
+## Current Research Overviews
+
+| Project | Research description | Workflow figure |
+|---|---|---|
+| 28 GHz SiGe PA | [Research](https://aryanaditta.github.io/academic/research.html#pa28) | [Overview](assets/research/pa28-workflow.webp) |
+| 27 GHz SiGe RF front end | [Research](https://aryanaditta.github.io/academic/research.html#rf27) | [Overview](assets/research/rf27-workflow.webp) |
+| GRACE floorplanning | [Research](https://aryanaditta.github.io/academic/research.html#floorplanning) | [Overview](assets/research/grace-workflow.webp) |
+| RTL-to-PPA and LLM optimization | [Research](https://aryanaditta.github.io/academic/research.html#rtl-qor) | [Overview](assets/research/rtl-ppa-workflow.webp) |
+
+The central research page and profile README use the same current figures. The central publications page separates published, submitted and in-preparation work. The earlier RTL reproducibility repository remains distinct from the current post-route study.
 
 ## Research Links
 
