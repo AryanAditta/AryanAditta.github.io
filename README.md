@@ -62,7 +62,7 @@ This repository contains:
 - academic profile pages
 - GitHub Pages deployment configuration
 
-The central CV URL is the maintained current version. Earlier specialized CV files and historical research materials are retained for compatibility; use the central CV for current applications. The historical 28 GHz thesis-stage gain was corrected to 15.94 dB in the current research descriptions.
+The central CV URL is the maintained current version. The legacy RFIC and EDA CV filenames also serve the same final combined CV (December 2026) to keep older direct links current. Earlier CV versions remain in Git history; historical research materials are unchanged. The historical 28 GHz thesis-stage gain was corrected to 15.94 dB in the current research descriptions.
 
 ## Current Research Overviews
 
