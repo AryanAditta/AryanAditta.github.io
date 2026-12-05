@@ -1,0 +1,83 @@
+/* Research-page workflow figures: natural aspect ratios, no empty side column.
+   Loaded after each site's existing styles; homepage cards remain unchanged. */
+.eda-flagship-top {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+.eda-flagship-visual,
+.research-card-stacked .research-visual-wide,
+#front-end-space > .support-card > .research-visual {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  height: auto;
+  padding: 9px 10px 8px;
+  gap: 5px;
+  align-self: start;
+  justify-content: flex-start;
+}
+.eda-flagship-visual a,
+.research-card-stacked .research-visual-wide a,
+#front-end-space > .support-card > .research-visual a {
+  display: block;
+  width: 100%;
+  min-height: 0;
+  flex: 0 0 auto;
+}
+.eda-flagship-visual img,
+.research-card-stacked .research-visual-wide img,
+#front-end-space > .support-card > .research-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}
+.eda-flagship-visual span,
+.research-card-stacked .research-visual-wide span,
+#front-end-space > .support-card > .research-visual span {
+  margin: 0;
+  line-height: 1.4;
+  text-align: center;
+}
+.eda-flagship-detail {
+  margin-top: 14px;
+  padding-top: 12px;
+}
+/* Match the same heading, question, figure, evidence order on the RFIC page. */
+.research-card-stacked {
+  display: block;
+}
+.research-card-stacked .research-copy-wide {
+  display: block;
+}
+.research-card-stacked .research-copy-wide > .status-row {
+  margin: 0 0 10px;
+}
+.research-card-stacked .research-copy-wide > .meta {
+  margin: 0 0 7px;
+}
+.research-card-stacked .research-copy-wide > h2 {
+  margin: 0 0 13px;
+  line-height: 1.28;
+}
+.research-card-stacked .research-copy-wide > .research-question {
+  margin: 0 0 14px;
+}
+.research-card-stacked .research-copy-wide > ul:not(.tags) {
+  margin-top: 14px;
+  padding-top: 12px;
+}
+.research-card-stacked .research-copy-wide > .research-action {
+  margin: 10px 0 7px;
+}
+#front-end-space > .support-card > .research-visual {
+  margin: 12px 0;
+}
+@media (max-width: 600px) {
+  .eda-flagship-top { gap: 11px; }
+  .eda-flagship-visual,
+  .research-card-stacked .research-visual-wide,
+  #front-end-space > .support-card > .research-visual { padding: 6px; }
+}
